@@ -9,11 +9,14 @@ Slug: skills
 <li>Python</li>
 <li>Django</li>
 <li>Node-RED</li>
-<li>SysML (MagicDraw / Cameo)</li>
+<li>SysML (MagicDraw / Cameo, MagicGrid)</li>
 <li>Data Analysis &amp; Visualization</li>
 <li>Streamlit</li>
 <li>Raspberry Pi / Hardware Prototyping</li>
 <li>HTML / CSS</li>
+<li>SQL / PostgreSQL</li>
+<li>PX4 / Gazebo Simulation</li>
+<li>Git</li>
 </ul>
 </div>
 
@@ -25,6 +28,9 @@ Slug: skills
 <li>Architecture Modeling</li>
 <li>Functional Decomposition</li>
 <li>Interface Definition</li>
+<li>Interface Control Documents</li>
+<li>Tradespace Analysis</li>
+<li>Lean Six Sigma Process Improvement</li>
 <li>Zero Trust Architecture</li>
 </ul>
 </div>

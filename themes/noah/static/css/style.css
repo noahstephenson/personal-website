@@ -489,3 +489,9 @@ footer {
     grid-template-columns: 1fr;
   }
 }
+
+/* Compact publication list */
+.pub-list li {
+  margin-bottom: 0.9rem;
+  line-height: 1.5;
+}
