@@ -58,3 +58,14 @@ Slug: experience
 </ul>
 
 </div>
+
+<div class="experience-entry">
+
+<p class="role">Cadet Public Relations Committee</p>
+<p class="org-date">USMA &middot; 2025</p>
+
+<ul>
+<li>Spoke about West Point and its mission to audiences in the surrounding communities.</li>
+</ul>
+
+</div>

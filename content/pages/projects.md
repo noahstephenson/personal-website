@@ -1,11 +1,13 @@
 Title: Projects
 Slug: projects
 
-<div class="project-card">
+<div class="project-card" id="lifeline">
 
 <h3>Project Lifeline: UAS Mission Assurance Simulation</h3>
 
 <p>The mission assurance layer for a simulated medical supply delivery: when mission software should change its recommendation, and what evidence it needs before reporting a completed delivery. Scenarios run in a deterministic Python model and in PX4 and Gazebo software-in-the-loop, with an Open MCT dashboard for replaying decisions. A 99-run boundary sensitivity study caught floating-point equality errors on the first pass; they were corrected and retested.</p>
+
+<figure class="case-figure"><img src="{static}/images/lifeline-demo.gif" alt="Replay of Lifeline scenario T-01 in the Open MCT dashboard" loading="lazy"><figcaption>Scenario T-01 replayed in the Open MCT dashboard.</figcaption></figure>
 
 <p><strong>Tools:</strong> <span class="tools-tag">Python</span> <span class="tools-tag">PX4</span> <span class="tools-tag">Gazebo</span> <span class="tools-tag">MAVSDK</span> <span class="tools-tag">Open MCT</span></p>
 
@@ -13,11 +15,13 @@ Slug: projects
 
 </div>
 
-<div class="project-card">
+<div class="project-card" id="spacecraft">
 
 <h3>Fractionated Spacecraft Architecture Tradespace</h3>
 
 <p>When is it worth splitting a spacecraft&rsquo;s functions across several vehicles? Across 37 monolithic and distributed architectures for an Earth-observation mission, simple fractionation fell below the monolithic baseline, while targeted redundancy raised availability from 0.8514 to as high as 0.9959 at higher mass and cost.</p>
+
+<figure class="case-figure"><a href="{static}/images/spacecraft-cost-vs-resilience.png"><img src="{static}/images/spacecraft-cost-vs-resilience.png" alt="Normalized cost against mission availability for 37 spacecraft architectures, Pareto-efficient designs highlighted" loading="lazy"></a><figcaption>Normalized cost against availability; Pareto-efficient designs highlighted.</figcaption></figure>
 
 <p><strong>Tools:</strong> <span class="tools-tag">Python</span> <span class="tools-tag">Tradespace Analysis</span></p>
 
@@ -25,7 +29,7 @@ Slug: projects
 
 </div>
 
-<div class="project-card">
+<div class="project-card" id="trading">
 
 <h3>Paper Trading Web App</h3>
 
@@ -37,7 +41,7 @@ Slug: projects
 
 </div>
 
-<div class="project-card">
+<div class="project-card" id="smart-magazine">
 
 <h3>Smart M4 Magazine</h3>
 

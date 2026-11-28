@@ -4,6 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{% block title %}{{ SITENAME }}{% endblock %}</title>
+  <meta name="description" content="Noah Stephenson, Systems Engineering cadet at West Point. Model-based systems engineering for defense systems.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ SITEURL }}/theme/css/style.css">
   <script>
     if (localStorage.getItem('theme') === 'dark') document.documentElement.classList.add('dark');
@@ -13,11 +17,12 @@
   <header>
     <a href="{{ SITEURL }}/" class="site-name">{{ SITENAME }}</a>
     <nav>
-      <a href="{{ SITEURL }}/about.html">About</a>
-      <a href="{{ SITEURL }}/research.html">Research</a>
-      <a href="{{ SITEURL }}/projects.html">Projects</a>
-      <a href="{{ SITEURL }}/skills.html">Skills</a>
-      <a href="{{ SITEURL }}/contact.html">Contact</a>
+      <a href="{{ SITEURL }}/about.html"{% if page is defined and page.slug == 'about' %} class="active" aria-current="page"{% endif %}>About</a>
+      <a href="{{ SITEURL }}/research.html"{% if page is defined and page.slug == 'research' %} class="active" aria-current="page"{% endif %}>Research</a>
+      <a href="{{ SITEURL }}/projects.html"{% if page is defined and page.slug == 'projects' %} class="active" aria-current="page"{% endif %}>Projects</a>
+      <a href="{{ SITEURL }}/experience.html"{% if page is defined and page.slug == 'experience' %} class="active" aria-current="page"{% endif %}>Experience</a>
+      <a href="{{ SITEURL }}/skills.html"{% if page is defined and page.slug == 'skills' %} class="active" aria-current="page"{% endif %}>Skills</a>
+      <a href="{{ SITEURL }}/contact.html"{% if page is defined and page.slug == 'contact' %} class="active" aria-current="page"{% endif %}>Contact</a>
       <button id="dark-toggle" aria-label="Toggle dark mode">☽</button>
     </nav>
   </header>

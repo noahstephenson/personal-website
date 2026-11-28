@@ -3,7 +3,7 @@ SITENAME = 'Noah Stephenson'
 SITEURL = ''
 
 THEME = 'themes/noah'
-STATIC_PATHS = ['images']
+STATIC_PATHS = ['images', 'papers']
 PAGE_PATHS = ['pages']
 DISPLAY_PAGES_ON_MENU = True
 

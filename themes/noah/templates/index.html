@@ -6,7 +6,12 @@
 <section class="home-identity">
   <h1>Noah Stephenson</h1>
   <p class="home-title">West Point &middot; Systems Engineering</p>
-  <p class="home-statement">Systems engineering student at West Point, focused on model-based design for defense systems.</p>
+  <p class="home-statement">Systems engineering cadet at West Point. I build SysML models and prototypes for defense systems, from drone module interfaces to authentication that keeps working when the network does not.</p>
+  <div class="home-highlights">
+    <div><p class="highlight-value">5</p><p class="highlight-label">papers published or accepted</p></div>
+    <div><p class="highlight-value">3</p><p class="highlight-label">accepted at the 2027 IEEE Aerospace Conference</p></div>
+    <div><p class="highlight-value">15</p><p class="highlight-label">cadets led as Sandhurst team captain</p></div>
+  </div>
 </section>
 
 <section class="featured-project">
@@ -16,7 +21,8 @@
     <div class="featured-body">
       <h2>GRALE Reference Architecture</h2>
       <p class="featured-meta">SysML &middot; Interface Control Documents &middot; MagicDraw/Cameo</p>
-      <p>SysML model and interface control documents for a bolt-on drone module, started as an Archaius intern and now a capstone I lead.</p>
+      <p>SysML model and interface control documents for a bolt-on drone module. I started it as an Archaius intern and now lead the capstone team taking it to a full reference architecture.</p>
+      <a href="{{ SITEURL }}/research.html#grale" class="arrow-link">Read more &rarr;</a>
     </div>
   </div>
   <div class="featured-card">
@@ -24,28 +30,31 @@
     <div class="featured-body">
       <h2>Tiered Multi-Factor Authentication System</h2>
       <p class="featured-meta">SysML &middot; Zero Trust &middot; MagicDraw/Cameo &middot; Raspberry Pi</p>
-      <p>Model-guided prototype of MFA that keeps working when the network does not. Presented and published at IEEE MILCOM 2026.</p>
-      <a href="{{ SITEURL }}/research.html" class="arrow-link">View all research &rarr;</a>
+      <p>A model-guided RFID, PIN, and fingerprint prototype that holds up when the network does not. Presented and published at IEEE MILCOM 2026.</p>
+      <a href="{{ SITEURL }}/research.html#mfa" class="arrow-link">Read more &rarr;</a>
     </div>
   </div>
 </section>
 
 <section class="secondary-projects">
   <p class="section-label">Other Work</p>
-  <div class="secondary-item">
-    <p class="secondary-number">03</p>
-    <h3>Aerospace Communications Studies</h3>
-    <p class="secondary-meta">Three papers accepted at the 2027 IEEE Aerospace Conference</p>
+  <div class="secondary-grid">
+    <a class="secondary-item" href="{{ SITEURL }}/research.html#aerospace">
+      <p class="secondary-number">03</p>
+      <h3>Aerospace Communications Studies</h3>
+      <p class="secondary-meta">Relay UAS &middot; UAV mesh &middot; LEO imagery</p>
+    </a>
+    <a class="secondary-item" href="{{ SITEURL }}/projects.html#lifeline">
+      <p class="secondary-number">04</p>
+      <h3>Project Lifeline</h3>
+      <p class="secondary-meta">PX4 &middot; Gazebo &middot; Python</p>
+    </a>
+    <a class="secondary-item" href="{{ SITEURL }}/projects.html#trading">
+      <p class="secondary-number">05</p>
+      <h3>Paper Trading Web Application</h3>
+      <p class="secondary-meta">Django &middot; Postgres &middot; Render</p>
+    </a>
   </div>
-  <div class="secondary-item">
-    <p class="secondary-number">04</p>
-    <h3>Project Lifeline</h3>
-    <p class="secondary-meta">PX4 &middot; Gazebo &middot; Python</p>
-  </div>
-  <div class="secondary-item">
-    <p class="secondary-number">05</p>
-    <h3>Paper Trading Web Application</h3>
-    <p class="secondary-meta">Django &middot; Python</p>
-  </div>
+  <p class="all-work"><a href="{{ SITEURL }}/research.html" class="arrow-link">All research &rarr;</a> &nbsp; <a href="{{ SITEURL }}/projects.html" class="arrow-link">All projects &rarr;</a></p>
 </section>
 {% endblock %}
