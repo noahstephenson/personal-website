@@ -1,9 +1,11 @@
 Title: About
 Slug: about
 
+<img class="headshot" src="{static}/images/noah-stephenson.jpg" alt="Noah Stephenson" width="160" height="160">
+
 I'm a senior (firstie) at the U.S. Military Academy, Class of 2027, studying Systems Engineering on the Cyber Security Engineering track in the Honors Program. I'm in Cadet Company B-1, where I captain the company's Sandhurst team.
 
-My work sits where systems engineering meets defense hardware: SysML architectures, interface control documents, and prototypes that test what the model assumes. This year that has meant a drone module interface for Archaius, an authentication system published at IEEE MILCOM, and three papers accepted at the 2027 IEEE Aerospace Conference.
+My work sits where systems engineering meets defense hardware: SysML architectures, interface control documents, and prototypes that test what the model assumes. This year that has meant interface modeling as an intern at Archaius, an authentication system published at IEEE MILCOM, and three papers accepted at the 2027 IEEE Aerospace Conference.
 
 <hr>
 

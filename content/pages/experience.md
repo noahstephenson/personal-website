@@ -7,7 +7,7 @@ Slug: experience
 <p class="org-date">Department of Systems Engineering, USMA &middot; August 2026 to May 2027</p>
 
 <ul>
-<li>Lead a capstone team extending my internship work to a complete SysML reference architecture for GRALE.</li>
+<li>Lead a capstone team extending my internship work to a complete SysML reference architecture.</li>
 </ul>
 
 </div>
@@ -18,8 +18,7 @@ Slug: experience
 <p class="org-date">Archaius &middot; Raleigh, NC &middot; July to August 2026</p>
 
 <ul>
-<li>Modeled the flight controller interface to GRALE in SysML.</li>
-<li>Wrote the interface control documents for that interface, tying the model to the documentation.</li>
+<li>Modeled a product interface in SysML and wrote the interface control documents that carry it.</li>
 </ul>
 
 </div>

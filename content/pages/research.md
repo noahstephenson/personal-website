@@ -4,7 +4,7 @@ Slug: research
 <p class="research-intro">Research and engineering studies from 2026. Most of it uses model-based systems engineering to pin down what a defense system has to guarantee, then tests that against a prototype or a simulation.</p>
 
 <nav class="jump-links" aria-label="On this page">
-<a href="#grale">GRALE</a>
+<a href="#archaius">Archaius</a>
 <a href="#mfa">Tiered MFA</a>
 <a href="#aerospace">Aerospace studies</a>
 <a href="#drone-recharging">Drone recharging</a>
@@ -12,23 +12,17 @@ Slug: research
 <a href="#publications">Publications</a>
 </nav>
 
-<div class="case-study" id="grale">
+<div class="case-study" id="archaius">
 
 <div class="case-study-header">
 <span class="case-number">01</span>
 <div>
-<h2>GRALE Reference Architecture</h2>
-<p class="case-meta">2026 to 2027 &middot; SysML &middot; MagicDraw/Cameo &middot; Interface Control Documents &middot; Archaius and USMA capstone</p>
+<h2>Reference Architecture Modeling, Archaius</h2>
+<p class="case-meta">2026 to 2027 &middot; SysML &middot; MagicDraw/Cameo &middot; Interface Control Documents</p>
 </div>
 </div>
 
-<p>GRALE is a bolt-on module for small drones, and a bolt-on only works if its interface to the host aircraft is clearly defined. I started on that interface as a summer intern at Archaius and now lead a capstone team carrying it forward.</p>
-
-<ul>
-<li>Modeled the flight controller interface to GRALE in SysML</li>
-<li>Wrote the interface control documents for that interface, tying the model to the documentation</li>
-<li>Lead a capstone team extending the work to a complete SysML reference architecture for GRALE</li>
-</ul>
+<p>As a summer intern at Archaius, a defense technology company, I modeled a product interface in SysML and wrote the interface control documents that carry it. I now lead a capstone team extending that work to a complete reference architecture.</p>
 
 </div>
 
@@ -60,6 +54,11 @@ Slug: research
 <li>Measured adversary containment across twenty protected resources: where two tiers authorize the same scope, a factor required by only one tier protects nothing</li>
 <li>Presented and published at IEEE MILCOM 2026</li>
 </ul>
+
+<figure class="case-figure">
+<a href="{static}/papers/stephenson-mfa-poster-ne-incose-2026.pdf"><img src="{static}/images/mfa-poster-ne-incose-2026.jpg" alt="Poster: Model-Based Rapid Prototyping of Tiered Multi-Factor Authentication for Cyber-Physical Systems" loading="lazy"></a>
+<figcaption>Poster presented at the NE INCOSE Fall Workshop, November 2026. Select it for the full PDF.</figcaption>
+</figure>
 
 </div>
 
@@ -130,7 +129,7 @@ Slug: research
 <h2 class="list-heading">Presentations</h2>
 
 <ul class="pub-list">
-<li><span class="pub-title">IEEE MILCOM 2026</span><span class="pub-venue">Paper presentation &middot; October 2026</span></li>
-<li><span class="pub-title">NE INCOSE Fall Workshop, Worcester Polytechnic Institute</span><span class="pub-venue">Poster &middot; November 2026</span></li>
+<li><span class="pub-title">IEEE MILCOM 2026</span><span class="pub-venue">Paper presentation &middot; October 2026</span><span class="pub-meta"><span class="pub-links"><a href="{static}/papers/stephenson-milcom-2026-slides.pdf">Slides</a></span></span></li>
+<li><span class="pub-title">NE INCOSE Fall Workshop, Worcester Polytechnic Institute</span><span class="pub-venue">Poster &middot; November 2026</span><span class="pub-meta"><span class="pub-links"><a href="{static}/papers/stephenson-mfa-poster-ne-incose-2026.pdf">Poster PDF</a></span></span></li>
 <li><span class="pub-title">Army Research Technical Exchange</span><span class="pub-venue">Poster &middot; September 2026</span></li>
 </ul>
