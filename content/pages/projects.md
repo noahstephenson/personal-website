@@ -15,20 +15,6 @@ Slug: projects
 
 </div>
 
-<div class="project-card" id="spacecraft">
-
-<h3>Fractionated Spacecraft Architecture Tradespace</h3>
-
-<p>When is it worth splitting a spacecraft&rsquo;s functions across several vehicles? Across 37 monolithic and distributed architectures for an Earth-observation mission, simple fractionation fell below the monolithic baseline, while targeted redundancy raised availability from 0.8514 to as high as 0.9959 at higher mass and cost.</p>
-
-<figure class="case-figure"><a href="{static}/images/spacecraft-cost-vs-resilience.png"><img src="{static}/images/spacecraft-cost-vs-resilience.png" alt="Normalized cost against mission availability for 37 spacecraft architectures, Pareto-efficient designs highlighted" loading="lazy"></a><figcaption>Normalized cost against availability; Pareto-efficient designs highlighted.</figcaption></figure>
-
-<p><strong>Tools:</strong> <span class="tools-tag">Python</span> <span class="tools-tag">Tradespace Analysis</span></p>
-
-<p><a href="https://github.com/noahstephenson/fractionated-spacecraft-tradespace" target="_blank" rel="noopener">GitHub &rarr;</a></p>
-
-</div>
-
 <div class="project-card" id="trading">
 
 <h3>Paper Trading Web App</h3>
