@@ -454,30 +454,7 @@ footer {
   transition: border-color 0.2s;
 }
 
-/* ── Home: highlights ── */
-.home-highlights {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1.5rem;
-  margin-top: 2.25rem;
-  max-width: 600px;
-}
-
-.highlight-value {
-  font-size: 1.6rem;
-  font-weight: 700;
-  letter-spacing: -0.03em;
-  line-height: 1.1;
-  color: var(--accent);
-}
-
-.highlight-label {
-  font-size: 0.75rem;
-  line-height: 1.45;
-  color: var(--muted);
-  margin-top: 0.3rem;
-}
-
+/* ── Home: featured cards ── */
 .featured-card + .featured-card {
   margin-top: 2rem;
   padding-top: 2rem;
@@ -838,7 +815,6 @@ a.secondary-item:hover {
     font-size: 0.66rem;
   }
 
-  .home-highlights,
   .secondary-grid,
   .skills-grid {
     grid-template-columns: 1fr;
